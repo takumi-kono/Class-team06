@@ -1,0 +1,807 @@
+
+/* =========================================
+   RECREATION PAGE
+   Modern Minimal x Elegant Gold
+========================================= */
+
+:root {
+    --memory-blue: #1554B5;
+    --memory-navy: #19263D;
+    --memory-deep: #173B57;
+    --memory-gold: #C6A15B;
+    --memory-light: #F3F7FC;
+    --memory-text: #64748B;
+    --memory-white: #FFFFFF;
+}
+
+/* GLOBAL */
+
+.recreation-page {
+    font-family: "Inter", "Noto Sans JP", sans-serif;
+    overflow: hidden;
+}
+
+.recreation-page h1,
+.recreation-page h2,
+.recreation-page h3,
+.recreation-page p {
+    margin-top: 0;
+}
+
+.recreation-page img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.gold-label {
+    display: inline-block;
+    color: var(--memory-gold);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+
+/* =========================================
+   01. HERO
+========================================= */
+
+.memory-hero {
+    min-height: 650px;
+
+    position: relative;
+    display: flex;
+    align-items: center;
+
+    padding: 100px max(7%, calc((100% - 1200px) / 2));
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255,255,255,0.98) 0%,
+            rgba(255,255,255,0.90) 48%,
+            rgba(255,255,255,0.15) 100%
+        ),
+        url("images/odaiba-01.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    border-bottom: 1px solid #E7EDF4;
+}
+
+.memory-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 720px;
+}
+
+.memory-hero h1 {
+    margin: 25px 0;
+
+    color: var(--memory-deep);
+
+    font-size: clamp(48px, 7vw, 88px);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -3px;
+}
+
+.memory-hero h1 span {
+    display: block;
+    color: var(--memory-blue);
+}
+
+.memory-hero h2 {
+    color: var(--memory-deep);
+    font-size: 23px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.memory-hero-content > p {
+    color: var(--memory-text);
+    font-size: 17px;
+    line-height: 2;
+    margin-bottom: 35px;
+}
+
+.memory-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 35px;
+
+    padding: 16px 25px;
+
+    background: var(--memory-blue);
+    color: var(--memory-white);
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    border: 1px solid var(--memory-blue);
+
+    transition: all 0.3s ease;
+}
+
+.memory-button:hover {
+    background: var(--memory-white);
+    color: var(--memory-blue);
+    transform: translateY(-4px);
+}
+
+.memory-button span {
+    color: var(--memory-gold);
+    font-size: 18px;
+}
+
+.hero-decoration {
+    position: absolute;
+    right: 5%;
+    bottom: 40px;
+
+    display: flex;
+    gap: 15px;
+
+    color: rgba(23,59,87,0.5);
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   02. INTRODUCTION
+========================================= */
+
+.memory-intro {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 120px 40px;
+}
+
+.section-heading {
+    max-width: 650px;
+}
+
+.section-heading h2 {
+    margin: 25px 0;
+
+    color: var(--memory-deep);
+    font-size: clamp(38px, 5vw, 60px);
+    line-height: 1.2;
+    letter-spacing: -2px;
+}
+
+.section-heading p {
+    max-width: 550px;
+
+    color: var(--memory-text);
+    font-size: 16px;
+    line-height: 2;
+}
+
+.memory-overview {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+
+    margin-top: 65px;
+}
+
+.overview-item {
+    padding: 30px;
+
+    border-top: 1px solid #DCE5EF;
+    border-bottom: 1px solid #DCE5EF;
+
+    transition: all 0.3s ease;
+}
+
+.overview-item:hover {
+    border-color: var(--memory-gold);
+    transform: translateY(-4px);
+}
+
+.overview-item span {
+    color: var(--memory-gold);
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.overview-item h3 {
+    margin: 12px 0 5px;
+
+    color: var(--memory-deep);
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.overview-item p {
+    color: var(--memory-text);
+    font-size: 14px;
+}
+
+
+/* =========================================
+   03. COMMON MEMORY SECTION
+========================================= */
+
+.memory-section {
+    padding: 110px 40px;
+}
+
+.memory-section-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.odaiba-section {
+    background: var(--memory-light);
+}
+
+.disney-section {
+    background: var(--memory-white);
+}
+
+.memory-title {
+    margin-bottom: 55px;
+}
+
+.memory-title h2 {
+    margin: 20px 0 10px;
+
+    color: var(--memory-deep);
+    font-size: clamp(40px, 5vw, 65px);
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.memory-title p {
+    color: var(--memory-text);
+    font-size: 16px;
+}
+
+
+/* =========================================
+   04. ODAIBA LAYOUT
+========================================= */
+
+.odaiba-layout {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 35px;
+    align-items: start;
+}
+
+.odaiba-main-image {
+    position: relative;
+    height: 550px;
+    overflow: hidden;
+}
+
+.odaiba-main-image img {
+    transition: transform 0.7s ease;
+}
+
+.odaiba-main-image:hover img {
+    transform: scale(1.04);
+}
+
+.image-caption {
+    position: absolute;
+    left: 25px;
+    bottom: 25px;
+
+    color: var(--memory-white);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.odaiba-side {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.odaiba-side > img {
+    height: 260px;
+}
+
+.memory-description {
+    padding: 10px 0;
+}
+
+.memory-description h3 {
+    margin: 18px 0;
+
+    color: var(--memory-deep);
+    font-size: 25px;
+}
+
+.memory-description p {
+    color: var(--memory-text);
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 12px;
+}
+
+
+/* =========================================
+   05. DISNEYSEA
+========================================= */
+
+.disney-feature {
+    position: relative;
+    height: 520px;
+    overflow: hidden;
+}
+
+.disney-feature img {
+    transition: transform 0.7s ease;
+}
+
+.disney-feature:hover img {
+    transform: scale(1.03);
+}
+
+.disney-feature::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        0deg,
+        rgba(15,30,50,0.8),
+        transparent 65%
+    );
+}
+
+.disney-feature-text {
+    position: absolute;
+    z-index: 2;
+
+    left: 45px;
+    bottom: 40px;
+
+    color: var(--memory-white);
+}
+
+.disney-feature-text span {
+    color: #E2C58B;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.disney-feature-text h3 {
+    margin-top: 15px;
+
+    font-size: clamp(30px, 4vw, 48px);
+    line-height: 1.2;
+}
+
+.disney-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+
+    margin-top: 30px;
+}
+
+.gallery-item {
+    overflow: hidden;
+}
+
+.gallery-item img {
+    height: 300px;
+    transition: transform 0.6s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.04);
+}
+
+.gallery-item p {
+    margin: 12px 0;
+
+    color: var(--memory-text);
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.disney-description {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 60px;
+
+    margin-top: 80px;
+    padding-top: 55px;
+
+    border-top: 1px solid #E2E8F0;
+}
+
+.disney-description h3 {
+    margin-top: 20px;
+
+    color: var(--memory-deep);
+    font-size: 26px;
+}
+
+.disney-description p {
+    color: var(--memory-text);
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   06. REFLECTION
+========================================= */
+
+.memory-reflection {
+    position: relative;
+    overflow: hidden;
+
+    background: var(--memory-navy);
+    color: var(--memory-white);
+
+    padding: 120px 40px;
+}
+
+.reflection-content {
+    max-width: 850px;
+    margin: 0 auto;
+
+    position: relative;
+    z-index: 2;
+}
+
+.reflection-content h2 {
+    margin: 30px 0;
+
+    font-size: clamp(45px, 6vw, 75px);
+    line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+.gold-line {
+    width: 55px;
+    height: 3px;
+    background: var(--memory-gold);
+
+    margin-bottom: 30px;
+}
+
+.reflection-content h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.reflection-content p {
+    max-width: 650px;
+
+    color: #C6D0DF;
+    font-size: 16px;
+    line-height: 2.2;
+}
+
+.reflection-signature {
+    display: inline-block;
+
+    margin-top: 35px;
+
+    color: var(--memory-gold);
+    font-size: clamp(22px, 3vw, 32px);
+    font-weight: 500;
+    font-style: italic;
+}
+
+.reflection-number {
+    position: absolute;
+    right: 5%;
+    bottom: -70px;
+
+    color: rgba(255,255,255,0.04);
+    font-size: 230px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+
+/* =========================================
+   07. BACK TO HOME
+========================================= */
+
+.back-home {
+    padding: 100px 30px;
+    text-align: center;
+    background: var(--memory-light);
+}
+
+.back-home h2 {
+    margin: 25px 0 35px;
+
+    color: var(--memory-deep);
+    font-size: clamp(35px, 5vw, 55px);
+    line-height: 1.2;
+}
+
+.back-home a {
+    display: inline-block;
+
+    padding: 15px 30px;
+
+    border: 1px solid var(--memory-blue);
+    color: var(--memory-blue);
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    transition: all 0.3s ease;
+}
+
+.back-home a:hover {
+    background: var(--memory-blue);
+    color: var(--memory-white);
+}
+
+
+/* =========================================
+   08. TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .memory-hero {
+        min-height: 600px;
+        padding: 80px 35px;
+    }
+
+    .memory-intro {
+        padding: 90px 35px;
+    }
+
+    .memory-section {
+        padding: 85px 35px;
+    }
+
+    .odaiba-layout {
+        grid-template-columns: 1fr 0.9fr;
+        gap: 20px;
+    }
+
+    .odaiba-main-image {
+        height: 450px;
+    }
+
+    .odaiba-side > img {
+        height: 210px;
+    }
+
+    .disney-feature {
+        height: 420px;
+    }
+
+    .gallery-item img {
+        height: 230px;
+    }
+
+    .disney-description {
+        gap: 30px;
+    }
+}
+
+
+/* =========================================
+   09. MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .memory-hero {
+        min-height: 650px;
+        padding: 75px 25px;
+
+        background-position: 60% center;
+
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(255,255,255,0.96),
+                rgba(255,255,255,0.65)
+            ),
+            url("images/odaiba-01.jpg");
+    }
+
+    .memory-hero h1 {
+        font-size: 49px;
+        letter-spacing: -2px;
+    }
+
+    .memory-hero h2 {
+        font-size: 19px;
+    }
+
+    .memory-hero-content > p {
+        font-size: 15px;
+    }
+
+    .hero-decoration {
+        right: 20px;
+        bottom: 25px;
+        font-size: 9px;
+    }
+
+    .memory-intro {
+        padding: 80px 25px;
+    }
+
+    .section-heading h2 {
+        font-size: 43px;
+    }
+
+    .section-heading p {
+        font-size: 14px;
+    }
+
+    .memory-overview {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-top: 40px;
+    }
+
+    .overview-item {
+        padding: 22px;
+    }
+
+    .memory-section {
+        padding: 75px 25px;
+    }
+
+    .memory-title {
+        margin-bottom: 35px;
+    }
+
+    .memory-title h2 {
+        font-size: 43px;
+    }
+
+    .memory-title p {
+        font-size: 14px;
+    }
+
+    .odaiba-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .odaiba-main-image {
+        height: 350px;
+    }
+
+    .odaiba-side > img {
+        height: 240px;
+    }
+
+    .memory-description {
+        padding-top: 5px;
+    }
+
+    .disney-feature {
+        height: 380px;
+    }
+
+    .disney-feature-text {
+        left: 22px;
+        bottom: 25px;
+    }
+
+    .disney-feature-text h3 {
+        font-size: 31px;
+    }
+
+    .disney-gallery {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        margin-top: 18px;
+    }
+
+    .gallery-item img {
+        height: 160px;
+    }
+
+    .gallery-item p {
+        font-size: 11px;
+    }
+
+    .disney-description {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-top: 45px;
+        padding-top: 35px;
+    }
+
+    .disney-description h3 {
+        font-size: 23px;
+    }
+
+    .memory-reflection {
+        padding: 85px 25px;
+    }
+
+    .reflection-content h2 {
+        font-size: 49px;
+    }
+
+    .reflection-content h3 {
+        font-size: 22px;
+    }
+
+    .reflection-content p {
+        font-size: 14px;
+    }
+
+    .reflection-number {
+        font-size: 120px;
+        bottom: -30px;
+    }
+
+    .back-home {
+        padding: 75px 20px;
+    }
+
+    .back-home h2 {
+        font-size: 37px;
+    }
+
+}
+
+
+/* =========================================
+   10. SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .memory-hero h1 {
+        font-size: 42px;
+    }
+
+    .memory-title h2 {
+        font-size: 36px;
+    }
+
+    .disney-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img {
+        height: 220px;
+    }
+
+}
+
+
+/* =========================================
+   11. ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .recreation-page *,
+    .recreation-page *::before,
+    .recreation-page *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+
+}
